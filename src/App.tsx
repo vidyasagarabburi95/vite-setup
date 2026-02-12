@@ -32,6 +32,9 @@ function App() {
       <p className="read-the-docs">
         Sagar Learning Git 
       </p>
+       <p className="read-the-docs">
+        Sagar Learning Git branching and Realse develop main 
+      </p>
     </>
   )
 }
